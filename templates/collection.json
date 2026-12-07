@@ -56,38 +56,6 @@
         "layout": "1"
       }
     },
-    "db7096be-e358-4fc3-8c65-d810472d5c81": {
-      "type": "halo-slideshow",
-      "name": "Black Friday Banner",
-      "settings": {
-        "show_slideshow": true,
-        "container": "full",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "padding_top_tablet": 0,
-        "padding_bottom_tablet": 0,
-        "padding_top_mobile": 0,
-        "padding_bottom_mobile": 0,
-        "block_title": "",
-        "block_text": "",
-        "block_title_align": "center",
-        "block_layout": "1",
-        "block_content": "absolute",
-        "block_content_style": "1",
-        "block_fade": true,
-        "block_autoplay": true,
-        "block_autoplay_time": 5,
-        "block_dots": false,
-        "block_dots_bg": "",
-        "block_dots_color": "",
-        "block_dots_border": "",
-        "block_arrows": true,
-        "block_arrows_bg": "",
-        "block_arrows_color": "",
-        "block_arrows_border": "",
-        "lookbook_style": "1"
-      }
-    },
     "halo_slideshow_CPxwM8": {
       "type": "halo-slideshow",
       "blocks": {
@@ -345,7 +313,6 @@
   },
   "order": [
     "header-collection",
-    "db7096be-e358-4fc3-8c65-d810472d5c81",
     "halo_slideshow_CPxwM8",
     "product-grid",
     "footer-collection",
