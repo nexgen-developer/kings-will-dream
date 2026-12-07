@@ -286,7 +286,6 @@
         "image_zVBAkk": {
           "type": "image",
           "name": "7th December - Gifting",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Kings-Will-Dream-Desktop_1861f1bc-7ddf-4b85-ae2f-87377dbb7f95.jpg",
             "mobile_image": "shopify://shop_images/Kings-Will-Dream-Mobile_fa33b055-b054-4b1a-990e-3b4ba2a1ff33.jpg",
@@ -334,6 +333,7 @@
         "image_q9bdUh": {
           "type": "image",
           "name": "30th November - Cyber Week",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Kings-Will-Dream-Desktop_7654fbbc-5564-4db5-9cf9-013c41fbff1e.jpg",
             "mobile_image": "shopify://shop_images/Kings-Will-Dream-Mobile_54ac7518-1f4a-4112-865f-3aafe330ed16.jpg",
