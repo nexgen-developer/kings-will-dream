@@ -286,7 +286,6 @@
         "image_KgXaXa": {
           "type": "image",
           "name": "18th December - Last Order",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Kings-Will-Dream-Desktop_e86631eb-789e-4bf7-88ac-d1de4e14f1ef.jpg",
             "mobile_image": "shopify://shop_images/Kings-Will-Dream-Mobile_1bda05a3-4625-4575-9e38-25099acd25b8.jpg",
@@ -334,6 +333,7 @@
         "image_zVBAkk": {
           "type": "image",
           "name": "7th December - Gifting",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Kings-Will-Dream-Desktop_1861f1bc-7ddf-4b85-ae2f-87377dbb7f95.jpg",
             "mobile_image": "shopify://shop_images/Kings-Will-Dream-Mobile_fa33b055-b054-4b1a-990e-3b4ba2a1ff33.jpg",
